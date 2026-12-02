@@ -25,3 +25,27 @@
 // - Category buttons (.filter-btn) set activeCategory, move is-active and aria-pressed.
 // - #searchBox (input event) sets query. Ignore capital letters.
 // - #count shows "Showing 3 of 8 items". If nothing matches, show a message.
+
+const pageTitle = document.querySelector("#pageTitle");
+pageTitle.textContent = "Home - Campus Cafe";
+
+const note = document.querySelector("#note");
+const noteBtn = document.querySelector("#noteBtn");
+
+noteBtn.addEventListener("click", () => {
+    const isHidden = note.classList.toggle("d-none");
+    noteBtn.textContent = isHidden ? "Show note" : "Hide note";
+    noteBtn.setAttribute("aria-expanded", !isHidden);
+});
+
+const homeBtn = document.querySelector("#testId");
+
+const themeBtn = document.querySelector("#themeBtn");
+
+themeBtn.addEventListener("click", ()=> {
+    const root = document.documentElement;
+    const goDark = root.getAttribute("data-bs-theme") !== "dark";
+    root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
+    themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
+    themeBtn.setAttribute("aria-pressed", goDark);
+})
