@@ -13,14 +13,12 @@ function show(text) {
 show("Warm-up page is working");
 
 // Task 1: Variables
-const name = "Kenny";
-const city = "Mississauga";
-let visits = 0;
-visitCount = visits + 1;
+const namePer = "Kenny";
+const nameCity = "Mississauga";
+let visitTotal = 0;
+visitCount = visitTotal + 1;
 
-function greet() {
-  console.log(`Hello, ${name} from ${city}. Visits: ${visitCount}`);
-}
+console.log(`Hello, ${namePer} from ${nameCity}. Visits: ${visitCount}`);
 
 // Task 2: Function and if (ticketLabel)
 
